@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treet Yourself Nurseries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="logo-nurseries.png" alt="Treet Yourself Nurseries Logo">
+  </div>
+
+  <!-- Desktop Nav -->
+  <nav class="desktop-nav">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">About Us</a></li>
+      <li><a href="#process">Our Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hamburger for Mobile -->
+  <div class="hamburger" onclick="toggleMobileMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Mobile Menu -->
+  <nav class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#services" onclick="closeMobileMenu()">About Us</a></li>
+      <li><a href="#process" onclick="closeMobileMenu()">Our Process</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1 class="journey">The Journey Starts Here . . . </h1>
+  <p>Southland-grown native plants for farms, councils, and restoration projects. Grown with a quality you can depend on.</p>
+  <button onclick="scrollToContact()">Order Now</button>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Trees</h2>
+  <div class="service-cards">
+    <div class="card">
+      <h3>Locally Grown</h3>
+      <p>Every plant we grow is raised right here in Southland soil, built to handle the conditions, wind, water and weeds.</p>
+    </div>
+    <div class="card">
+      <h3>Community at Our Roots</h3>
+      <p>Grown local, for locals by locals. We've been planting trees for Southland farmers since 2022, and strive to understand and work with our communities.</p>
+    </div>
+    <div class="card">
+      <h3>Trees With Purpose</h3>
+      <p>From riparian planting to shelterbelts and revegetation, our natives are selected to restore ecosystems, protect waterways, and support Southland’s future.</p>
+    </div>
+  </div>
+
+  <section id="process" class="process">
+    <h2>Our Process</h2>
+    <div class="process-steps">
+      <div class="step"><h3>1. Seed to Seedling</h3><p>We start by sourcing quality native seed and raising strong, healthy seedlings in our Southland nursery.</p></div>
+      <div class="step"><h3>2. Hands-On Care</h3><p>Each plant is nurtured through every stage — watered, hardened-off, and grown tough for real-world conditions.</p></div>
+      <div class="step"><h3>3. Ready When You Are</h3><p>Once they’re established and planting-ready, we prepare your order with care, accuracy, and good communication.</p></div>
+      <div class="step"><h3>4. Supporting Your Project</h3><p>Picking up? Delivering? Need advice on spacing, species selection, or layout? We’re here to help you make the most of your planting. We can even develop a 3D view of how the project will look all planted out, and send a crew to plant them for you.</p></div>
+    </div>
+  </section>
+
+  <section class="catalogue-section">
+    <h2 class="catalogue">Plant Catalogue — Pre-Season Ordering</h2>
+    
+    <div class="catalogue-cta">
+      <h3>Ready to order or need advice?</h3>
+      <p>We’ll help you choose the right species mix and quantities for your project — big or small.</p>
+      <a href="#contact" class="order-btn large">Get in Touch for a Quote</a>
+    </div>
+
+    <div class="catalogue-grid">
+      <div class="plant-card">
+        <img src="dreamBaby%20copy%202.png" alt="Mānuka plant" />
+        <h3>Mānuka (Leptospermum scoparium)</h3>
+        <p class="about-tree">A hardy native shrub or small tree producing abundant nectar-rich flowers that support pollinators and are the source of world-famous mānuka honey.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="Seano's.png" alt="Kānuka plant" />
+        <h3>Kānuka (Kunzea robusta / ericoides)</h3>
+        <p class="about-tree">A fast-growing pioneer tree used in large-scale revegetation and nurse-crop plantings, tolerant of poor soils and exposed sites.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="Logans.png" alt="Pūkio plant" />
+        <h3>Pūkio / Pūrei (Carex secta)</h3>
+        <p class="about-tree">A robust native sedge ideal for wetland edges, riparian margins, and stormwater sites, valued for soil stabilisation and habitat value.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="dreamBaby%20copy%202.png" alt="Flax plant" />
+        <h3>Flax / Harakeke (Phormium tenax)</h3>
+        <p class="about-tree">A classic New Zealand native with strong architectural foliage and cultural significance, excellent for erosion control and wetland plantings.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="dreamBaby%20copy%202.png" alt="Kōwhai plant" />
+        <h3>Kōwhai (Sophora microphylla)</h3>
+        <p class="about-tree">A medium-sized native tree famous for its bright yellow flowers and ecological value as a nectar source for native birds.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="Seano's.png" alt="Toetoe plant" />
+        <h3>Toetoe (Austroderia richardii / toetoe)</h3>
+        <p class="about-tree">A tall native grass with graceful plumes, widely used in riparian and wetland plantings for soil consolidation and visual impact.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="Logans.png" alt="Cabbage Tree plant" />
+        <h3>Cabbage Tree / Tī kōuka (Cordyline australis)</h3>
+        <p class="about-tree">An iconic evergreen native with sword-like leaves, used in landscape plantings, shelter belts, and amenity planting for vertical structure.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+
+      <div class="plant-card">
+        <img src="dreamBaby%20copy%202.png" alt="Custom native plant" />
+        <h3>Custom Order – Species on Request</h3>
+        <p class="about-tree">Can’t see what you’re after? We offer custom propagation of additional native species by request, subject to seasonal availability and minimum order quantities.</p>
+        <div class="coming-soon">Available Autumn 2026</div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Order Enquiry & Contact</h2>
+  <p>We’ll get back to you promptly with advice, availability, and pricing.</p>
+
+  <!-- Visible contact details -->
+  <div class="contact-info">
+    <p><strong>Call us:</strong> <a href="tel:+64274675725">027 467 5725</a></p>
+    <p><strong>Email:</strong> <a href="mailto:treetyourselves@gmail.com">treetyourselves@gmail.com</a></p>
+    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/profile.php?id=61552820380797" target="_blank">Message us on Facebook</a></p>
+  </div>
+  
+  <form id="contactForm" class="form-fields">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="tel" id="phone" placeholder="Your Phone (optional)">
+    <textarea id="message" rows="8" placeholder="Enter text here..." required></textarea>
+    <button class="submit" type="button" onclick="sendEmail()">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 Treet Yourself Nurseries. All rights reserved.</p>
+  <p>
+    Phone: <a href="tel:+64274675725">027 467 5725</a> | 
+    Email: <a href="mailto:treetyourselves@gmail.com">treetyourselves@gmail.com</a> | 
+    <a href="https://www.facebook.com/profile.php?id=61552820380797" target="_blank">Find us on Facebook</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+// Mobile menu functions
+function toggleMobileMenu() {
+  document.getElementById('mobileNav').classList.toggle('active');
+  document.querySelector('.hamburger').classList.toggle('active');
+}
+
+function closeMobileMenu() {
+  document.getElementById('mobileNav').classList.remove('active');
+  document.querySelector('.hamburger').classList.remove('active');
+}
+
+// Gmail form
+function sendEmail() {
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  if (!name || !email || !message) {
+    alert("Please fill in your name, email, and message.");
+    return;
+  }
+
+  const subject = "Order Enquiry from " + name;
+  const body = `Hi Treet Yourself team,
+
+Name: ${name}
+Email: ${email}
+${phone ? "Phone: " + phone + "\n\n" : "\n"}
+Message:
+${message}
+
+Thanks!`;
+
+  const encodedSubject = encodeURIComponent(subject);
+  const encodedBody = encodeURIComponent(body);
+
+  const gmailUrl = `https://mail.google.com/mail/u/0/?view=cm&fs=1&to=treetyourselves@gmail.com&su=${encodedSubject}&body=${encodedBody}`;
+
+  window.open(gmailUrl, '_blank');
+
+  alert("Gmail has opened with your message ready to send!\n\nJust review and hit Send in the new tab.");
+
+  document.getElementById('name').value = '';
+  document.getElementById('email').value = '';
+  document.getElementById('phone').value = '';
+  document.getElementById('message').value = '';
+}
+
+// Scroll to contact
+function scrollToContact() {
+  document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+  closeMobileMenu();
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,745 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: white;
+}
+
+header {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+  z-index: 100;
+}
+
+header img {
+  height: 50px;
+}
+
+nav {
+  flex: 1;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 40px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #d4af37; /* gold hover */
+}
+
+section {
+  padding: 140px 10%;
+  min-height: 80vh;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('new-land.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 220px 10%;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #FFD83C;
+	font-style: italic; 
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  background: #007cc3;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero button:hover {
+/*  background: #17a44d;*/
+	background: #2da4f4 ; 
+}
+
+.services, .process, .work, .contact {
+  text-align: center;
+}
+
+.services h2, .process h2, .work h2, .contact h2 {
+  color: #d4af37;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.card {
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  width: 260px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #1db95455;
+}
+
+.process-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px; /* More spacing between elements */
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.step {
+  background: #111;
+  padding: 40px;
+  border-left: 5px solid #d4af37;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.work {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  text-align: left;
+  padding: 140px 15%; /* More empty space on sides */
+}
+
+.work-text {
+  flex: 1;
+}
+
+.work-text h2 {
+  text-align: left;
+}
+
+.work-images {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.work-images img {
+  width: 48%;
+  border-radius: 10px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button.submit {
+  background: #d4af37;
+  color: #000;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.submit:hover {
+  background: #1db954;
+  color: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  color: #999;
+}
+
+.journey{
+	
+	color: #FFD83C
+}
+
+--
+
+/*
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f5;
+      color: #1b1b1b;
+    }
+*/
+
+/*
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: #0f2f1f;
+      color: white;
+    }
+*/
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.85;
+    }
+
+    .offer-banner {
+      background: #d9e8d0;
+      padding: 15px;
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #0f2f1f;
+    }
+
+    .catalogue-section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .catalogue-section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      color: #FFD83C;
+		padding-bottom: 5%; 
+    }
+
+    .catalogue-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+	padding-bottom: 2%; 
+    }
+
+    .plant-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+.plant-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px #50C878;
+}
+
+    .plant-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      background: #e6e6e6;
+    }
+
+    .plant-card h3 {
+      margin: 15px 0 8px;
+      color: #0f2f1f;
+    }
+
+    .plant-card p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      margin-bottom: 15px;
+    }
+
+    .coming-soon {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: #FD0E35;
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+
+    .order-btn {
+      padding: 12px;
+      background: #007cc3;
+      color: white;
+      text-align: center;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .order-btn:hover {
+      background: #2da4f4 ;
+    }
+.about-tree{
+	color: black; 
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  z-index: 101;
+	color: red; 
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: white;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Mobile Nav */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 70%;
+  max-width: 300px;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.98);
+  padding-top: 100px;
+  transition: right 0.4s ease;
+  z-index: 100;
+  text-align: center;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-nav li {
+  margin: 30px 0;
+}
+
+.mobile-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.mobile-nav a:hover {
+  color: #d4af37;
+}
+
+.mobile-nav.active {
+  right: 0;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  header {
+    padding: 20px 30px;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 901px) {
+  .mobile-nav,
+  .hamburger {
+    display: none;
+  }
+}
+
+/* Optional: larger CTA button */
+.catalogue-cta .large {
+  font-size: 1.2rem;
+  padding: 15px 40px;
+  margin-top: 20px;
+  display: inline-block;
+}
+/*
+    .timeline-list {
+      max-width: 800px;
+      margin: 0 auto;
+      list-style: none;
+      padding: 0;
+    }
+*/
+
+/*
+    .timeline-list li {
+      padding: 12px 0;
+      font-size: 1.1rem;
+      border-bottom: 1px solid #e3e3e3;
+      color: #333;
+    }
+*/
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  flex-shrink: 0;
+}
+
+header img {
+  height: 50px;
+}
+
+/* Desktop Nav */
+.desktop-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 40px;
+}
+
+.desktop-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.desktop-nav a:hover {
+  color: #d4af37;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: white;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Mobile Nav */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 70%;
+  max-width: 300px;
+  height: 100vh;
+  background: rgba(0,0,0,0.98);
+  padding-top: 100px;
+  transition: right 0.4s ease;
+  z-index: 999;
+  text-align: center;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-nav li {
+  margin: 30px 0;
+}
+
+.mobile-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.mobile-nav a:hover {
+  color: #d4af37;
+}
+
+.mobile-nav.active {
+  right: 0;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  header {
+    padding: 20px 30px;
+  }
+}
+
+@media (min-width: 901px) {
+  .hamburger,
+  .mobile-nav {
+    display: none;
+  }
+}
+
+/* Optional larger CTA button */
+.catalogue-cta .large {
+  font-size: 1.2rem;
+  padding: 15px 40px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+
+
+/* Mobile Nav - Force Vertical Layout */
+.mobile-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.mobile-nav li {
+  margin: 40px 0 !important;  /* More generous vertical spacing */
+  width: 100%;
+}
+
+.mobile-nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 1.6rem;         /* Slightly larger for easy tapping */
+  font-weight: 600;
+  padding: 10px 20px;
+  transition: color 0.3s;
+}
+
+.mobile-nav a:hover {
+  color: #d4af37;
+}
+
+--
+.mobile-nav a {
+  /* existing styles */
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.mobile-nav li:last-child a {
+  border-bottom: none;
+}
+
+./* Add breathing room between CTA and plant catalogue grid */
+.catalogue-cta {
+  margin-bottom: 60px;  /* Main gap - adjust if you want more/less */
+  text-align: center;
+}
+
+.catalogue-cta .large {
+  font-size: 1.2rem;
+  padding: 15px 40px;
+  margin-top: 40px;
+  display: inline-block;
+}
+
+/* Optional: extra spacing on mobile if it feels tight */
+@media (max-width: 900px) {
+  .catalogue-cta {
+    margin-bottom: 50px;
+  }
+}
+
+.padding-custom{
+	padding-bottom: 130px; 
+	margin-bottom: 50px; 
+}
+
+
+/* CTA spacing */
+.catalogue-cta {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.catalogue-cta .large {
+  font-size: 1.2rem;
+  padding: 15px 40px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+@media (max-width: 900px) {
+  .catalogue-cta {
+    margin-bottom: 50px;
+  }
+}
+
+/* Mobile Nav - Force clean vertical layout */
+.mobile-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.mobile-nav li {
+  margin: 40px 0 !important;
+  width: 100%;
+}
+
+.mobile-nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  transition: color 0.3s;
+}
+
+.mobile-nav a:hover {
+  color: #d4af37;
+}
+
+/* Contact info styling */
+.contact-info {
+  text-align: center;
+  margin: 30px 0 40px;
+  font-size: 1.1rem;
+}
+
+.contact-info p {
+  margin: 12px 0;
+}
+
+.contact-info a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Footer contact links */
+footer p {
+  margin: 10px 0;
+  font-size: 0.95rem;
+  color: #aaa;
+}
+
+footer a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
